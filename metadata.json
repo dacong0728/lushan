@@ -1,0 +1,6 @@
+{
+  "name": "云端牯岭 · 庐山 12.31 懒人雪山跨年手册",
+  "description": "一份为懒人定制的 INS 风庐山跨年休闲度假指南：不费腿看雾凇雪景、乘索道云海登高、住进牯岭暖气雪镇迎接零点跨年。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
